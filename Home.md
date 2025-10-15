@@ -6,7 +6,7 @@ This Wiki contains setup guides, configuration steps, and reference materials fo
 
 ## 📚 Table of Contents
 
-- [⚙️ Setting up Entra App](SharePoint-App-Registration-Guide)
+- [⚙️ Setting up Entra App](../Register-Entra-Application)
 - [🔧 Configuring Business Central Integration](Business-Central-Setup)
 - [💡 Contributing & Support Guidelines](../)
 - [🐛 Report Issues](../../issues)
