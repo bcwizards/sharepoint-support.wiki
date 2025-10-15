@@ -1,13 +1,14 @@
 🪣 SharePoint App Registration Guide
 1. Prerequisites
-•	An Azure subscription with access to Azure Entra ID (Azure Active Directory).
-•	A Microsoft 365 tenant with SharePoint Online enabled.
-•	Admin permissions to register applications and grant API permissions.
+* An Azure subscription with access to Azure Entra ID (Azure Active Directory).
+* A Microsoft 365 tenant with SharePoint Online enabled.
+* Admin permissions to register applications and grant API permissions.
 ________________________________________
 2. Register an Application in Azure Entra
 1.	Sign in to the Azure portal.
 2.	Navigate to App registrations > New registration.
- 
+<img width="824" height="169" alt="Picture11" src="https://github.com/user-attachments/assets/64e9fe67-099d-4adf-9199-d1b82a4879a9" />
+
 3.	Provide:
 o	Name: e.g., SharePointApp
 o	Supported account types: Choose based on your scenario (usually Accounts in this organizational directory only).
