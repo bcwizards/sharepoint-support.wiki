@@ -7,7 +7,7 @@ This Wiki contains setup guides, configuration steps, and reference materials fo
 ## 📚 Table of Contents
 
 - [⚙️ Setting up Entra App](../wiki/Register-Entra-Application)
-- [🔧 Configuring Business Central Integration](Business-Central-Setup)
+- [🔧 Configuring Business Central](Business-Central-Setup)
 - [💡 Contributing & Support Guidelines](../)
 - [🐛 Report Issues](../../issues)
 - [📘 Microsoft Graph Permissions Reference](https://learn.microsoft.com/graph/permissions-reference)
