@@ -27,12 +27,17 @@ In the **General** section, fill in the following fields:
 
 Next, configure Business Central to authenticate against your Azure Entra App using the credentials you created earlier.
 
-1. In the **SharePoint Setup** page, go to the **Authentication** section.
-2. Enter the following values from your Azure App registration:
+Enter the following values from your Azure App registration:
 
-**Client ID** | The Application (Client) ID from your Azure App registration
-**Client Secret** | The Secret Value generated under Certificates & Secrets (ensure it’s still valid)
-**Tenant ID** | The Directory (Tenant) ID of your organization. *( Optional, Hidden by default; required for on-prem installations or if the Business Central tenant differs from the Azure App.)*
+> - **Client ID** — The Application (Client) ID from your Azure App registration.  
+>   *(You can find this under Azure Portal → App registrations → Overview.)*
+
+> - **Client Secret** — The Secret Value generated under **Certificates & Secrets** in Azure.  
+>   ⚠️ *Make sure it’s still valid; secrets expire after the set duration.*
+
+> - **Tenant ID** — The Directory (Tenant) ID of your organization.  
+>   *(Optional, hidden by default; required for on-prem installations or if the Business Central tenant differs from the Azure App.)*
+
 
 3. Make sure that the **API permissions** in Azure have already been granted **admin consent** for:
    - `Sites.Read.All`
@@ -48,7 +53,7 @@ Once all details are entered, confirm that Business Central can successfully com
 
 1. On the **SharePoint Setup** page, locate and click **Test Connection**.  
 2. Wait for the confirmation message:
-   - ✅ *Connection successful* — everything is set up correctly.
+   - ✅ *SharePoint connection test successful. Authentication is working properly.* — everything is set up correctly.
    - ⚠️ *Connection failed* — verify your authentication details and API permissions.
 
 **If the connection fails:**
