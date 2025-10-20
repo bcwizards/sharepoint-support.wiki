@@ -1,4 +1,6 @@
-# 🪣 SharePoint App Registration Guide
+# 🪣
+***
+ SharePoint App Registration Guide
 
 ## 1. Prerequisites
 
@@ -65,14 +67,4 @@ You should now have the following:
 ✅ **You’ve successfully registered your Entra App!**
 ---
 
-## ▶️ Next Step: Configure Your SharePoint App (
-
-Once you’ve completed the Azure Entra App registration, continue with the next guide to connect it with Business Central:
-
-➡️ [Configure Your SharePoint App](Business-Central-Setup)
-
-This section covers:
-- Linking your Azure App to Business Central
-- Setting up authentication fields (Client ID, Client Secret, Tenant ID)
-- Testing the SharePoint connection
-
+# ▶️ Next Step: [Configure Your SharePoint App](Business-Central-Setup)
