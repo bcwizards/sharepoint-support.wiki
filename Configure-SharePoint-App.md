@@ -10,7 +10,8 @@ To establish the connection between your SharePoint environment and Business Cen
 
 In **Business Central**, search for and open **SharePoint Setup**.
 In the **General** section, fill in the following fields:
-<img width="752" height="383" alt="setup_1" src="https://github.com/user-attachments/assets/89adb5e1-edbf-4435-b511-d48b63f1e21a" />
+
+<img width="672" height="311" alt="setup_1" src="https://github.com/user-attachments/assets/fc30331e-e569-460a-abb4-cc9c037d46d5" />
 
 > - **Base URL** — The main SharePoint Online site URL  
 >   *(e.g., `https://yourcompany.sharepoint.com`)*  
