@@ -12,9 +12,11 @@ In **Business Central**, search for and open **SharePoint Setup**.
 In the **General** section, fill in the following fields:
 <img width="752" height="383" alt="setup_1" src="https://github.com/user-attachments/assets/89adb5e1-edbf-4435-b511-d48b63f1e21a" />
 
-> **Base URL** | The main SharePoint Online site URL (e.g., `https://yourcompany.sharepoint.com`)|
-> **Site** | The specific SharePoint site or subsite you want to link to Business Central (e.g., `https://yourcompany.sharepoint.com/sites/Finance`)|
-> **Document Library** | (Optional) Specify the document library name if you’re connecting to a particular one|
+> - **Base URL** — The main SharePoint Online site URL  
+>   *(e.g., `https://yourcompany.sharepoint.com`)*  
+> - **Site** — The specific SharePoint site or subsite you want to link to Business Central  
+>   *(e.g., `https://yourcompany.sharepoint.com/sites/Finance`)*  
+> - **Document Library** *(optional)* — Specify the document library name if you’re connecting to a particular one
 
 ✅ *This ensures Business Central knows which SharePoint site it will communicate with.*
 
