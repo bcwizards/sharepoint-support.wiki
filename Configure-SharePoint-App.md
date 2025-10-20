@@ -17,7 +17,7 @@ In the **General** section, fill in the following fields:
 >   *(e.g., `https://yourcompany.sharepoint.com`)*  
 > - **Site** — The specific SharePoint site or subsite you want to link to Business Central  
 >   *(e.g., `https://yourcompany.sharepoint.com/sites/Finance`)*  
-> - **Document Library** *(optional)* — Specify the document library name if you’re connecting to a particular one
+> - **Shared Folder** *(optional)* — Specify the document library name if you’re connecting to a particular one - Shared Documents by default
 
 ✅ *This ensures Business Central knows which SharePoint site it will communicate with.*
 
