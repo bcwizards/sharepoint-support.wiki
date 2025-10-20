@@ -62,17 +62,17 @@ You should now have the following:
 4. After adding, click **Grant admin consent** for the tenant
 <img width="780" height="284" alt="Picture6" src="https://github.com/user-attachments/assets/eac88928-7556-4a13-806d-03af68c9af56" />
 
+✅ **You’ve successfully registered your Entra App!**
 ---
 
-## 5. Configure Business Central SharePoint Setup
+## ▶️ Next Step: Configure Your SharePoint App (
 
-1. Open the **SharePoint Setup** page in **Business Central**  
-2. Fill in the following fields using values from your Azure App Registration:
-   - **Client ID**
-   - **Client Secret**
-   - **Tenant ID** (hidden by default — only required for on-prem installations or when the Business Central tenant ID differs from the Azure App Registration)
-<img width="780" height="321" alt="Picture7" src="https://github.com/user-attachments/assets/92045152-62e2-4d97-b9b8-1ee2f7ceb79e" />
+Once you’ve completed the Azure Entra App registration, continue with the next guide to connect it with Business Central:
 
----
+➡️ [Configure Your SharePoint App](Business-Central-Setup)
 
-✅ **You’ve successfully registered and configured your SharePoint App!**
+This section covers:
+- Linking your Azure App to Business Central
+- Setting up authentication fields (Client ID, Client Secret, Tenant ID)
+- Testing the SharePoint connection
+
