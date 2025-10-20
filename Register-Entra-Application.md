@@ -67,4 +67,4 @@ You should now have the following:
 ✅ **You’ve successfully registered your Entra App!**
 ---
 
-# ▶️ Next Step: [Configure Your SharePoint App](Business-Central-Setup)
+### ▶️ Next Step: [Configure Your SharePoint App](Business-Central-Setup)
