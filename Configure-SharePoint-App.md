@@ -67,4 +67,4 @@ Once all details are entered, confirm that Business Central can successfully com
 
 ---
 
-## ▶️ Next Step: SharePoint Location Setup(SharePoint-Location-Setup)
+## ▶️ Next Step: [SharePoint Location Setup](SharePoint-Location-Setup)
