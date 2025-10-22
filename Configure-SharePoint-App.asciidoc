@@ -1,0 +1,93 @@
+= Configure the SharePoint App in Business Central
+
+Once your *Azure Entra App* is registered, the next step is to link your *SharePoint site* to *Business Central* and authenticate it using the credentials you created earlier. This configuration establishes a secure integration between your SharePoint environment and Business Central for document storage and collaboration.
+
+---
+
+== Link SharePoint to Business Central
+
+To establish the initial connection between your SharePoint environment and Business Central:
+
+. In *Business Central*, search for and open **SharePoint Setup**.
+. In the **General** section, complete the following fields:
+
+image::https://github.com/user-attachments/assets/fc30331e-e569-460a-abb4-cc9c037d46d5[alt="SharePoint Setup page in Business Central",width=672,height=311]
+
+* **Base URL** – Specify the main SharePoint Online site URL.  
+  Example: `https://yourcompany.sharepoint.com`
+
+* **Site** – Enter the specific SharePoint site or subsite that you want to link to Business Central.  
+  Example: `https://yourcompany.sharepoint.com/sites/Finance`
+
+* **Shared Folder** *(optional)* – Define the document library name if you are connecting to a specific library. Defaults to **Shared Documents** if left blank.
+
+[NOTE]
+====
+The Base URL and Site fields determine the root location of your SharePoint connection. Ensure these values correspond to valid, accessible SharePoint resources.
+====
+
+---
+
+== Configure Authentication Fields
+
+Next, configure the authentication settings so that Business Central can securely access SharePoint through your Azure Entra App.
+
+Enter the credentials from your Azure App registration:
+
+* **Client ID** – The Application (Client) ID from your Azure App registration.  
+  Found in Azure Portal → *App registrations → Overview*.
+
+* **Client Secret** – The secret value generated under *Certificates & Secrets* in Azure.  
+  Ensure that it is valid and has not expired.
+
+* **Tenant ID** – The Directory (Tenant) ID of your organization.  
+  *(Optional; hidden by default. Required for on-prem installations or when the Business Central tenant differs from the Azure App registration.)*
+
+[IMPORTANT]
+====
+Before testing the connection, confirm that your Azure App has the following Microsoft Graph API permissions, and that **Admin Consent** has been granted:
+
+* `Sites.Read.All`  
+* `Sites.ReadWrite.All`
+====
+
+[TIP]
+====
+If you need help locating your application credentials, refer to the *Setting up Entra App* guide in this Wiki.
+====
+
+---
+
+== Test the SharePoint Connection
+
+After you have completed the configuration, verify the connection between Business Central and SharePoint.
+
+. On the **SharePoint Setup** page, select **Test Connection**.
+. Wait for the system to validate the authentication and permissions.
+
+Possible outcomes:
+
+|===
+| Result | Description
+
+| ✅ *SharePoint connection test successful. Authentication is working properly.* | The integration is correctly configured and communication between systems is functional.  
+
+| ⚠️ *Connection failed.* | Verify that your credentials, Tenant ID, and API permissions are correct, and that the SharePoint site is reachable.  
+|===
+
+If the connection fails, perform the following checks:
+
+* Confirm that your **Client Secret** has not expired.  
+* Ensure the **Tenant ID** matches your current Azure directory.  
+* Verify that the **Base URL** and **Site** fields are pointing to valid SharePoint resources.  
+* Revalidate permissions in Azure and confirm that **Admin Consent** was applied.
+
+[NOTE]
+====
+Once the connection test succeeds, your SharePoint App is fully configured in Business Central and ready for document management, automation, and integration workflows.
+====
+
+---
+
+=== Proceed to the next section: link:SharePoint-Location-Setup[**SharePoint Location Setup**]
+
