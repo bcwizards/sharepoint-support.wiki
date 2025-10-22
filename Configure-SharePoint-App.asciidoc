@@ -89,5 +89,5 @@ Once the connection test succeeds, your SharePoint App is fully configured in Bu
 
 ---
 
-=== Proceed to the next section: link:SharePoint-Location-Setup[**SharePoint Location Setup**]
+== Proceed to the next section: link:SharePoint-Location-Setup[**SharePoint Location Setup**]
 
