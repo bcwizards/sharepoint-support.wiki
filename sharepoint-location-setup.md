@@ -65,4 +65,4 @@ Each combination of **Site Name** and **Shared Folder** defines the physical des
 
 ---
 
-➡️ [Conditional Setup](conditional-location-setup)
+➡️ [Conditional Setup](Conditional-Location-Setup)
