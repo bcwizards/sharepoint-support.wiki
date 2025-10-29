@@ -2,7 +2,7 @@
 
 ---
 
-## 1. Prerequisites
+## Prerequisites
 
 Before starting, make sure you have:
 
@@ -14,7 +14,7 @@ Before starting, make sure you have:
 
 ---
 
-## 2. Register an Application in Azure Entra
+## Register an Application in Azure Entra
 
 1. Sign in to the [Azure Portal](https://portal.azure.com).  
 2. Go to **App registrations → New registration**.
@@ -55,7 +55,7 @@ You should now have:
 
 ---
 
-## 4. Assign Microsoft Graph API Permissions
+## Assign Microsoft Graph API Permissions
 
 1. Go to **API permissions → Add a permission**.  
 2. Choose **Microsoft Graph** → **Application permissions**.  
@@ -73,7 +73,7 @@ You should now have:
 
 ---
 
-## ✅ Completion
+Completion
 
 🎉 You’ve successfully registered your Entra App!  
 Keep your **Client ID**, **Tenant ID**, and **Secret Value** handy — you’ll need them in the next step.
