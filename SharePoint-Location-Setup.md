@@ -1,4 +1,4 @@
-# 📂 SharePoint Location Setup
+# SharePoint Location Setup
 
 Once your **SharePoint App** is connected and authenticated in **Business Central**, the final step is to configure **SharePoint Locations**.  
 This setup defines where files and documents will be stored or accessed within your SharePoint environment.
