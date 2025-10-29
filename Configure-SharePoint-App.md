@@ -1,5 +1,3 @@
-# Configure Your SharePoint App in Business Central
-
 Once your **Azure Entra App** is registered, the next step is to link your **SharePoint site** to **Business Central** and authenticate it using the credentials you created earlier.
 
 ---
