@@ -10,12 +10,11 @@ This setup defines where files and documents will be stored or accessed within y
 In **Business Central**, use the search bar and look for **SharePoint Location Setup** or use the action on SharePoint Setup page.
 The first time a page is opened the user will be presented with a prompt asking if they want to initialize default locations.
 
-<img width="810" height="382" alt="image" src="https://github.com/user-attachments/assets/cb2039ae-dbf5-4965-82f2-9daba875f7e1" />
+<img style="width:60%;" alt="image" src="https://github.com/user-attachments/assets/cb2039ae-dbf5-4965-82f2-9daba875f7e1" />
 
 By clicking yes default locations will be inserted in the table and by doing so SharePoint will be activated in those areas.
 
-<img width="1332" height="556" alt="image" src="https://github.com/user-attachments/assets/22301fb3-9161-4d41-a812-3e3b4feaae42" />
-
+<img style="width:70%;" alt="locations" src="https://github.com/user-attachments/assets/b4e4f42b-f638-4b87-88df-39398cb2d9c1" />
 
 > 💡 *Each SharePoint Location represents a specific document library or folder that Business Central can interact with.*
 
