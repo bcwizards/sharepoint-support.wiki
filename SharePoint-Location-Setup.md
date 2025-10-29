@@ -5,7 +5,7 @@ This setup defines where files and documents will be stored or accessed within y
 
 ---
 
-## 🧭 Step 1: Open the SharePoint Locations Page
+## Open the SharePoint Locations Page
 
 In **Business Central**, use the search bar and look for **SharePoint Location Setup** or use the action on SharePoint Setup page.
 The first time a page is opened the user will be presented with a prompt asking if they want to initialize default locations.
@@ -20,67 +20,49 @@ By clicking yes default locations will be inserted in the table and by doing so 
 
 ---
 
-## 🗂 Step 2: Define General Location Details
+## Table and Reference Configuration
 
-In the **General** section, complete the following fields:
+This section determines which Business Central table is associated with a given SharePoint location and how its folders are organized.
 
-- **Code** — A short, descriptive identifier for the SharePoint location (e.g., `FINANCE-DOCS` or `PROJECT-FILES`).
-- **Description** — A meaningful name for the location (e.g., `Finance Department Documents`).
-- **Base URL** — The root SharePoint site URL used for this location.  
-  *(e.g., `https://yourcompany.sharepoint.com/sites/Finance`)*
-- **Site** — The specific SharePoint subsite name, if applicable.  
-  *(e.g., `Finance` or `Projects`)*
-- **Document Library** — The document library where files will be stored.  
-  *(e.g., `Shared Documents` or `Invoices`)*
+| Field | Description |
+|--------|--------------|
+| **Table Name** | Defines a source table for which to enable SharePoint |
+| **Folder Name** | Defines the folder name created or used in SharePoint for this table (e.g., `Customers`, `Sales`). |
+| **Subfolder Name** | Defines the caption of the subfolder field. |
+| **Reference** | Defines the field caption associated with the reference field. |
 
-> ⚠️ *Ensure the Base URL and Document Library match existing paths in SharePoint. Incorrect values will result in failed uploads or missing references.*
-
----
-
-## 🔧 Step 3: Configure Folder Path (Optional)
-
-If you want Business Central to store files in a specific folder structure within the library:
-
-1. In the **Folder Path** field, specify the folder name or relative path.  
-   *(e.g., `Invoices/2025` or `Projects/Completed`)*  
-2. Business Central will automatically create the folder if it doesn’t exist.
-
-> 💡 *Folder paths help organize content for different departments, projects, or processes.*
+Using these fields, administrators can define how folder structures are generated.  
+For example, linking the *Customer* table with the “No.” field creates folders such as: Shared Documents/Customers/10000
+If *Name* field is specified in the Reference and the Location Type is set to Entity then the path created will be: Shared Documents/Customers/10000 (Adatum Corp.)
 
 ---
 
-## 🧩 Step 4: Assign the Location to Business Central Records
+## Parent Table Relationships
 
-Once your location is defined, associate it with relevant Business Central entities.
+Parent-child relationships define how data from related tables are structured within SharePoint.  
+This configuration is typically used when sub-entities (e.g., Sales Documents) must be organized under parent records (e.g., Customers).
 
-Examples include:
+| Field | Description |
+|--------|-------------|
+| **Parent Table Name** | Displays the caption of the parent table (e.g., `Customer` for `Sales Header` table). |
+| **Parent Field** | Displays the caption of the parent field. (e.g., `Bill-to Customer No.`) |
 
-- **Customers** — To store customer-related files.  
-- **Vendors** — For supplier documents.  
-- **Jobs or Projects** — For shared project materials.  
-- **Sales Orders** — For automatically saving order attachments.
-
-> 🔗 *You can set a default SharePoint Location in Business Central setup pages, or select one directly on each record as needed.*
-
----
-
-## 🧪 Step 5: Test the Location Connection
-
-1. On the **SharePoint Locations** page, select your new location.  
-2. Choose **Test Connection** from the ribbon.  
-3. Wait for the confirmation message:
-   - ✅ **Connection successful** — The location is valid and accessible.
-   - ⚠️ **Connection failed** — Verify your Base URL, Site, and Library values.
-
-> 💡 *If testing fails, confirm that the connected Azure App has permission to access the specified site and library.*
+This configuration supports folder hierarchies such as: Shared Documents/Customers/10000 (Adatum Corp.)/Sales/Document Number
 
 ---
 
-## ✅ Completion
+## Site and Folder Settings
 
-🎉 You’ve successfully configured **SharePoint Locations** in **Business Central**!  
-You can now store, access, and manage documents directly from your SharePoint environment.
+This section defines the SharePoint site and document library associated with the location.
+
+| Field | Description |
+|--------|-------------|
+| **Location Type** | Specifies the type of location. Options include:<br>• **Entity** – For master data (e.g., Customers, Vendors).<br>• **Document** – For transactional data (e.g., Sales Orders, Invoices). |
+| **Site Name** | The name of the SharePoint site where files are stored. (Optional - overwrites the site specified in SharePoint Setup) |
+| **Shared Folder** | The name of the document library within the site (e.g., `Shared Documents`, `Invoices`). (Optional - overwrites the folder specified in SharePoint Setup) |
+
+Each combination of **Site Name** and **Shared Folder** defines the physical destination where Business Central stores documents in SharePoint. Should be used if using multi-site setup in SharePoint.
 
 ---
 
-➡️ [Verify SharePoint Permissions](Verify-Permissions)
+➡️ [Conditional Setup](conditional-location-setup)
